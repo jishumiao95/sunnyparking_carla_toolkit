@@ -220,11 +220,11 @@ If you find this work helpful, please cite:
 @ARTICLE{11789576,
   author={Miao, Jishu and Chen, Han and Zhai, Jiankun and Liu, Qi and Hirakawa, Tsubasa and Yamashita, Takayoshi and Fujiyoshi, Hironobu},
   journal={IEEE Access}, 
-  title={SunnyParking: Multi-Shot Trajectory Generation and Motion State Awareness for Human-like Parking}, 
+  title={SunnyParking: Multi-Shot Trajectory Generation and Motion State Awareness for Human-Like Parking}, 
   year={2026},
-  volume={},
+  volume={14},
   number={},
-  pages={1-1},
+  pages={183657-183675},
   keywords={Modeling;Trajectory;Gears;Vehicles;Conferences;Educational institutions;Grounding;Planning;Autonomous driving;Computers;Automated parking;autonomous driving;end-to-end planning;imitation learning},
   doi={10.1109/ACCESS.2026.3752444}}
 ```
